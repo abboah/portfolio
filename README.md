@@ -1,16 +1,30 @@
-# portfolio
+# Portfolio
 
-A new Flutter project.
+Festus Abboah's personal portfolio, built with React, TypeScript, Tailwind CSS
+and Vite.
 
-## Getting Started
+Live: https://festus-abboah-portfolio.vercel.app
 
-This project is a starting point for a Flutter application.
+## Run it
 
-A few resources to get you started if this is your first Flutter project:
+```
+npm install
+npm run dev
+```
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+`npm run build` checks types and writes the site to `dist/`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Update the content
+
+Nearly everything is in `src/App.tsx`:
+
+| What | Where |
+|---|---|
+| Availability, contract line, stack, links | Constants at the top |
+| Case studies | `featured` |
+| Other projects | `more` |
+| Colours and fonts | `src/index.css` |
+| CV | `public/Festus_Abboah_CV.pdf` |
+
+`vercel.json` sends every path to `index.html`, so pages such as `/work` load
+directly.
